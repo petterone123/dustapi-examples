@@ -1,0 +1,31 @@
+name: Update price table
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  update-prices:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Refresh README price table
+        run: python3 scripts/update_prices.py
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "No price changes"
+            exit 0
+          fi
+          git config user.name "dustapi-bot"
+          git config user.email "contact@dustapi.com"
+          git add README.md
+          git commit -m "chore: refresh live price table"
+          git push
