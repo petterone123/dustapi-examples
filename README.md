@@ -36,7 +36,7 @@ curl https://dustapi.com/v1/chat/completions \
 | `gpt-6.3-astra` | $0.577776 | $2.8889 | $0.028889 | GPT Plus Welfare (Ultra Low) | 92.78% off |
 | `gpt-6-astra` | $0.72222 | $3.6111 | $0.072222 | GPT Plus Welfare (Ultra Low) | 92.78% off |
 
-_Generated 2026-12-25 19:48 UTC from `https://dustapi.com/api/pricing` (9 models)._
+_Generated 2026-12-25 20:22 UTC from `https://dustapi.com/api/pricing` (9 models)._
 <!-- PRICES:END -->
 
 Prices are USD per 1M tokens (standard context). "From" is the cheapest group
