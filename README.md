@@ -54,7 +54,7 @@ curl https://dustapi.com/v1/chat/completions \
 | `claude-opus-5-6` | $7.5 | $37.5 | $0.375 | Claude MAX Full | -87.50% off |
 | `claude-fable-5-2` | $15 | $75 | $0.375 | Claude MAX Full | -87.50% off |
 
-_Generated 2026-12-28 13:13 UTC from `https://dustapi.com/api/pricing` (27 models)._
+_Generated 2026-12-29 12:38 UTC from `https://dustapi.com/api/pricing` (27 models)._
 <!-- PRICES:END -->
 
 Prices are USD per 1M tokens (standard context). "From" is the cheapest group
