@@ -28,12 +28,10 @@ curl https://dustapi.com/v1/chat/completions \
 |---|---|---|---|---|---|
 | `gpt-6.1-terra` | $0.065 | $0.325 | $0.00325 | GPT Plus Welfare (Ultra Low) | 93.50% off |
 | `claude-haiku-5-5` | $0.09625 | $0.48125 | $0.009625 | Claude MAX Value | 3.75% off |
-| `gpt-5.6-terra` | $0.13 | $0.78 | $0.013 | GPT Plus Welfare (Ultra Low) | 93.50% off |
 | `gpt-6-sol` | $0.13 | $0.65 | $0.013 | GPT Plus Welfare (Ultra Low) | 93.50% off |
+| `gpt-6.1-sol` | $0.13 | $0.65 | $0.0065 | GPT Plus Welfare (Ultra Low) | 93.50% off |
+| `gpt-6.2-sol` | $0.13 | $0.65 | $0.0065 | GPT Plus Welfare (Ultra Low) | 93.50% off |
 | `deepseek-v4.1-flash` | $0.287 | $1.148 | $0.0287 | DeepSeek Welfare | 96.50% off |
-| `gpt-5.6-sol` | $0.325 | $1.95 | $0.0325 | GPT Plus Welfare (Ultra Low) | 93.50% off |
-| `gpt-6.1-sol` | $0.35 | $1.75 | $0.0175 | GPT Plus Value | 82.50% off |
-| `gpt-6.2-sol` | $0.35 | $1.75 | $0.0175 | GPT Plus Value | 82.50% off |
 | `claude-sonnet-5` | $0.5 | $2.5 | $0.05 | Claude Kiro | 75.00% off |
 | `claude-sonnet-5-5` | $0.5 | $2.5 | $0.05 | Claude Kiro | 75.00% off |
 | `gpt-6.2-astra` | $0.52 | $2.6 | $0.026 | GPT Plus Welfare (Ultra Low) | 93.50% off |
@@ -44,17 +42,19 @@ curl https://dustapi.com/v1/chat/completions \
 | `gemini-4-hydrogen` | $1.125 | $5.625 | $0.1125 | Gemini Ultra | 25.00% off |
 | `claude-opus-4-8` | $1.25 | $6.25 | $0.125 | Claude Kiro | 75.00% off |
 | `claude-opus-5` | $1.25 | $6.25 | $0.125 | Claude Kiro | 75.00% off |
+| `gpt-5.6-terra` | $1.25 | $7.5 | $0.125 | GPT Official Key | 37.50% off |
 | `gemini-4-neon` | $2.25 | $11.25 | $0.225 | Gemini Ultra | 25.00% off |
 | `claude-fable-5` | $2.5 | $12.5 | $0.25 | Claude Kiro | 75.00% off |
 | `claude-fable-5-1` | $2.5 | $12.5 | $0.0625 | Claude Kiro | 75.00% off |
 | `gemini-4-carbon` | $3 | $15 | $0.3 | Gemini Ultra | 25.00% off |
 | `deepseek-v4.1-flash-1017` | $3.075 | $12.3 | $0.015 | DeepSeek Standard | 62.50% off |
 | `deepseek-v4.1-flash-1214` | $3.075 | $12.3 | $0.015 | DeepSeek Standard | 62.50% off |
+| `gpt-5.6-sol` | $3.125 | $18.75 | $0.3125 | GPT Official Key | 37.50% off |
 | `claude-sonnet-5-6` | $3.75 | $18.75 | $0.1875 | Claude MAX Full | -87.50% off |
 | `claude-opus-5-6` | $7.5 | $37.5 | $0.375 | Claude MAX Full | -87.50% off |
 | `claude-fable-5-2` | $15 | $75 | $0.375 | Claude MAX Full | -87.50% off |
 
-_Generated 2026-12-31 12:24 UTC from `https://dustapi.com/api/pricing` (27 models)._
+_Generated 2027-01-01 12:52 UTC from `https://dustapi.com/api/pricing` (27 models)._
 <!-- PRICES:END -->
 
 Prices are USD per 1M tokens (standard context). "From" is the cheapest group
